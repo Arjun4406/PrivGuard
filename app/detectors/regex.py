@@ -31,7 +31,12 @@ CARD = (
     r"(?<!\d)(?:\d{4}(?:[\s-]?\d{4}){3}"
     r"|3[47]\d{2}[\s-]?\d{6}[\s-]?\d{5})(?!\d)"
 )
+EMAIL = (
+    r"(?<![\w.+-])[\w.+-]+@(?:[\w-]+\.)+"
+    r"(?i:com|in|org|net|edu|gov|io|ai|co|me|dev|info)(?![\w-])"
+)
 PATTERNS = {
+    "EMAIL": EMAIL,
     "UPI": UPI,
     "PAN": PAN,
     "IFSC": IFSC,

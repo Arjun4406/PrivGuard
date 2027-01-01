@@ -107,3 +107,13 @@ Please use only fake data. This is a learning project and not DPDP compliant.
 - Better tests with pytest
 - Separate login for each user
 - Name detection
+## Screenshots
+
+### API Documentation
+![API Documentation](Screenshots/api_docs.png)
+
+### PII Masking
+![PII Masking](Screenshots/masked_prompt.png)
+
+### Test Results
+![Test Results](Screenshots/llm_reply.png)
