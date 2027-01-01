@@ -1,0 +1,23 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# database
+*.db
+
+# editor, OS and local files
+.vscode/
+.DS_Store
+Thumbs.db
+*.zip
+big_test.jsonl

@@ -1,0 +1,5 @@
+.env
+venv/
+shield.db
+__pycache__/
+.git/

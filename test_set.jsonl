@@ -1,0 +1,50 @@
+{"text": "Mera number 9876543210 hai", "entities": [{"type": "PHONE", "value": "9876543210"}]}
+{"text": "bhai 8123456789 pe call karna", "entities": [{"type": "PHONE", "value": "8123456789"}]}
+{"text": "WhatsApp karo 7012345678", "entities": [{"type": "PHONE", "value": "7012345678"}]}
+{"text": "Contact: +91 9988776655", "entities": [{"type": "PHONE", "value": "+91 9988776655"}]}
+{"text": "+91-9090909090 save kar lo", "entities": [{"type": "PHONE", "value": "+91-9090909090"}]}
+{"text": "number hai 98765 01234", "entities": [{"type": "PHONE", "value": "98765 01234"}]}
+{"text": "phone 91234-56780 hai mera", "entities": [{"type": "PHONE", "value": "91234-56780"}]}
+{"text": "mobile:6301234567, shaam ko call", "entities": [{"type": "PHONE", "value": "6301234567"}]}
+{"text": "mera no 987-654-3210 hai", "entities": [{"type": "PHONE", "value": "987-654-3210"}]}
+{"text": "09812345678 pe ring karo", "entities": [{"type": "PHONE", "value": "09812345678"}]}
+{"text": "919812312312 par message bhejo", "entities": [{"type": "PHONE", "value": "919812312312"}]}
+{"text": "papa ka number 98 76 54 32 10 hai", "entities": [{"type": "PHONE", "value": "98 76 54 32 10"}]}
+{"text": "Mera PAN ABCDE1234F hai", "entities": [{"type": "PAN", "value": "ABCDE1234F"}]}
+{"text": "pan card: BQTPK7788L", "entities": [{"type": "PAN", "value": "BQTPK7788L"}]}
+{"text": "pan abcde9999z likh lo", "entities": [{"type": "PAN", "value": "abcde9999z"}]}
+{"text": "PAN-AKLPM4321Q verify karo", "entities": [{"type": "PAN", "value": "AKLPM4321Q"}]}
+{"text": "form mein (ZZZPZ1111Z) daalna", "entities": [{"type": "PAN", "value": "ZZZPZ1111Z"}]}
+{"text": "Sir pan hai CWXPS5566H.", "entities": [{"type": "PAN", "value": "CWXPS5566H"}]}
+{"text": "PAN no. DFGPR 2468 K hai", "entities": [{"type": "PAN", "value": "DFGPR 2468 K"}]}
+{"text": "panABCPT1357M bhej diya", "entities": [{"type": "PAN", "value": "ABCPT1357M"}]}
+{"text": "UPI rahul@okaxis par bhejo", "entities": [{"type": "UPI", "value": "rahul@okaxis"}]}
+{"text": "paise 9876543210@ybl pe daal do", "entities": [{"type": "UPI", "value": "9876543210@ybl"}]}
+{"text": "mera upi priya.sharma@okhdfcbank hai", "entities": [{"type": "UPI", "value": "priya.sharma@okhdfcbank"}]}
+{"text": "scan nahi ho raha, amit_99@paytm use karo", "entities": [{"type": "UPI", "value": "amit_99@paytm"}]}
+{"text": "bhej diya neha-k@ibl.", "entities": [{"type": "UPI", "value": "neha-k@ibl"}]}
+{"text": "UPI:store.delhi@oksbi", "entities": [{"type": "UPI", "value": "store.delhi@oksbi"}]}
+{"text": "id hai rohit@ upi", "entities": [{"type": "UPI", "value": "rohit@ upi"}]}
+{"text": "vikas@apl.Jaldi bhejo", "entities": [{"type": "UPI", "value": "vikas@apl"}]}
+{"text": "Call 9812345670, PAN ABCPD1234E", "entities": [{"type": "PHONE", "value": "9812345670"}, {"type": "PAN", "value": "ABCPD1234E"}]}
+{"text": "UPI sonu@ybl, phone 8899001122", "entities": [{"type": "UPI", "value": "sonu@ybl"}, {"type": "PHONE", "value": "8899001122"}]}
+{"text": "PAN MNOPQ6789R aur UPI meena@axl", "entities": [{"type": "PAN", "value": "MNOPQ6789R"}, {"type": "UPI", "value": "meena@axl"}]}
+{"text": "9000011111 ya 9000022222 dono chalu hai", "entities": [{"type": "PHONE", "value": "9000011111"}, {"type": "PHONE", "value": "9000022222"}]}
+{"text": "Order ID 9876501234 kab aayega?", "entities": []}
+{"text": "Transaction ref 7234567890 failed", "entities": []}
+{"text": "Meri email test.user@gmail.com hai", "entities": []}
+{"text": "Kal 4 baje meeting hai", "entities": []}
+{"text": "Bill 12500 rupaye ka hai", "entities": []}
+{"text": "PIN code 201306 hai", "entities": []}
+{"text": "Flight AI2024 late hai", "entities": []}
+{"text": "Account balance 50000 hai", "entities": []}
+{"text": "Train number 12951 pakadni hai", "entities": []}
+{"text": "@rahul ko tag karo", "entities": []}
+{"text": "Price Rs 99@ per piece", "entities": []}
+{"text": "Product code ABCDE12345 hai", "entities": []}
+{"text": "Serial 1234567890 note karo", "entities": []}
+{"text": "Date 27-12-2026 hai", "entities": []}
+{"text": "OTP 482913 kisi ko mat batana", "entities": []}
+{"text": "IFSC SBIN0001234 hai", "entities": [{"type": "IFSC", "value": "SBIN0001234"}]}
+{"text": "Room 302 mein aao", "entities": []}
+{"text": "Score 250/3 ho gaya", "entities": []}

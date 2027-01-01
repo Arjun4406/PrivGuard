@@ -1,0 +1,5 @@
+cryptography==51.0.1
+fastapi==0.168.5
+langchain-groq==1.2.1
+python-dotenv==1.2.5
+uvicorn==0.58.0

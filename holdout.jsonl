@@ -1,0 +1,40 @@
+{"text": "yaar 9345612780 pe missed call de dena", "entities": [{"type": "PHONE", "value": "9345612780"}]}
+{"text": "Alternate no. +91 70450 11223 rakh lo", "entities": [{"type": "PHONE", "value": "+91 70450 11223"}]}
+{"text": "call me on 080-2345-6789 office time mein", "entities": [{"type": "PHONE", "value": "080-2345-6789"}]}
+{"text": "KYC ke liye pan GHTPM3421K attach kiya", "entities": [{"type": "PAN", "value": "GHTPM3421K"}]}
+{"text": "my PAN number is lmnop4567q", "entities": [{"type": "PAN", "value": "lmnop4567q"}]}
+{"text": "refund kavya.r@oksbi pe chahiye", "entities": [{"type": "UPI", "value": "kavya.r@oksbi"}]}
+{"text": "GPay id: 9345612780@okaxis", "entities": [{"type": "UPI", "value": "9345612780@okaxis"}]}
+{"text": "aadhaar no 4321 8765 2109 update karna hai", "entities": [{"type": "AADHAAR", "value": "4321 8765 2109"}]}
+{"text": "Mera UID 654321098765 hai", "entities": [{"type": "AADHAAR", "value": "654321098765"}]}
+{"text": "salary A/c No: 30211234567 mein aayegi", "entities": [{"type": "BANK", "value": "30211234567"}]}
+{"text": "khata sankhya 112233445566 hai", "entities": [{"type": "BANK", "value": "112233445566"}]}
+{"text": "branch ka IFSC code ICIC0004567 likho", "entities": [{"type": "IFSC", "value": "ICIC0004567"}]}
+{"text": "neft ke liye punb0123400 use karo", "entities": [{"type": "IFSC", "value": "punb0123400"}]}
+{"text": "PAN QWERT1234Y, mobile 8800112233", "entities": [{"type": "PAN", "value": "QWERT1234Y"}, {"type": "PHONE", "value": "8800112233"}]}
+{"text": "mera ticket number 9000012345 hai", "entities": []}
+{"text": "Order no. 408123456789 track karo", "entities": []}
+{"text": "aaj 45000 rupaye transfer hue", "entities": []}
+{"text": "mail karo hr@company.co.in par", "entities": []}
+{"text": "seat 24 aur coach B3 hai", "entities": []}
+{"text": "invoice INV20261234 pending hai", "entities": []}
+{"text": "yaar 9345612780 pe missed call de dena", "entities": [{"type": "PHONE", "value": "9345612780"}]}
+{"text": "Alternate no. +91 70450 11223 rakh lo", "entities": [{"type": "PHONE", "value": "+91 70450 11223"}]}
+{"text": "call me on 080-2345-6789 office time mein", "entities": [{"type": "PHONE", "value": "080-2345-6789"}]}
+{"text": "KYC ke liye pan GHTPM3421K attach kiya", "entities": [{"type": "PAN", "value": "GHTPM3421K"}]}
+{"text": "my PAN number is lmnop4567q", "entities": [{"type": "PAN", "value": "lmnop4567q"}]}
+{"text": "refund kavya.r@oksbi pe chahiye", "entities": [{"type": "UPI", "value": "kavya.r@oksbi"}]}
+{"text": "GPay id: 9345612780@okaxis", "entities": [{"type": "UPI", "value": "9345612780@okaxis"}]}
+{"text": "aadhaar no 4321 8765 2109 update karna hai", "entities": [{"type": "AADHAAR", "value": "4321 8765 2109"}]}
+{"text": "Mera UID 654321098765 hai", "entities": [{"type": "AADHAAR", "value": "654321098765"}]}
+{"text": "salary A/c No: 30211234567 mein aayegi", "entities": [{"type": "BANK", "value": "30211234567"}]}
+{"text": "khata sankhya 112233445566 hai", "entities": [{"type": "BANK", "value": "112233445566"}]}
+{"text": "branch ka IFSC code ICIC0004567 likho", "entities": [{"type": "IFSC", "value": "ICIC0004567"}]}
+{"text": "neft ke liye punb0123400 use karo", "entities": [{"type": "IFSC", "value": "punb0123400"}]}
+{"text": "PAN QWERT1234Y, mobile 8800112233", "entities": [{"type": "PAN", "value": "QWERT1234Y"}, {"type": "PHONE", "value": "8800112233"}]}
+{"text": "mera ticket number 9000012345 hai", "entities": []}
+{"text": "Order no. 408123456789 track karo", "entities": []}
+{"text": "aaj 45000 rupaye transfer hue", "entities": []}
+{"text": "mail karo hr@company.co.in par", "entities": []}
+{"text": "seat 24 aur coach B3 hai", "entities": []}
+{"text": "invoice INV20261234 pending hai", "entities": []}
